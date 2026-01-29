@@ -162,7 +162,7 @@ export default function Footer() {
   const socialLinks = [
     {
       icon: Facebook,
-      href: "https://www.facebook.com/profile.php?id=61587019948288",
+      href: "https://www.facebook.com/people/Divatharv-Vikas-Foundation/61587019948288/",
       name: "Facebook",
     },
     {
