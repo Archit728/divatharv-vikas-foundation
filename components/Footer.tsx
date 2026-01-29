@@ -138,7 +138,14 @@
 
 "use client";
 
-import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
+import {
+  Facebook,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  Phone,
+} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -155,13 +162,18 @@ export default function Footer() {
   const socialLinks = [
     {
       icon: Facebook,
-      href: "https://www.facebook.com/share/16aRWrMz5P/?mibextid=qi2Omg",
+      href: "https://www.facebook.com/profile.php?id=61587019948288",
       name: "Facebook",
     },
     {
       icon: Instagram,
       href: "https://www.instagram.com/divatharvvikasfoundation/",
       name: "Instagram",
+    },
+    {
+      icon: Linkedin,
+      href: "https://www.linkedin.com/company/divatharv-vikas-foundation",
+      name: "LinkedIn",
     },
   ];
 
