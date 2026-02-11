@@ -204,7 +204,7 @@ export default function Footer() {
               through compassion, consciousness, and community-driven
               initiatives.
             </p>
-            <Image
+            {/* <Image
               src="footer iftdo.jpg"
               alt="iftdo logo"
               width={150}
@@ -212,7 +212,37 @@ export default function Footer() {
             ></Image>
             <p className="text-gray-300 leading-relaxed">
               Member of IFTDO: <br /> Driving Global Change
-            </p>
+            </p> */}
+            <div className="flex space-x-8 mb-4">
+              {/* First Logo Block */}
+              <div className="flex flex-col items-center text-center">
+                <Image
+                  src="/footer iftdo.jpg"
+                  alt="IFTDO logo"
+                  width={150}
+                  height={100}
+                  className="object-contain"
+                />
+                <p className="text-gray-300 leading-relaxed mt-2 text-sm">
+                  Member of IFTDO <br />
+                  Driving Global Change
+                </p>
+              </div>
+
+              {/* Second Logo Block */}
+              <div className="flex flex-col items-center text-center">
+                <Image
+                  src="/logo_member.png"
+                  alt="Vishwa Yuvak Kendra"
+                  width={150}
+                  height={100}
+                  className="object-contain"
+                />
+                <p className="text-gray-300 leading-relaxed mt-2 text-sm">
+                  Member of Vishwa Yuvak Kendra <br />
+                </p>
+              </div>
+            </div>
           </div>
 
           {/* Quick Links */}
