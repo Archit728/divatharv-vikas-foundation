@@ -20,8 +20,8 @@ const slides = [
     title: "Join Us<br/>At The<br/>5th International<br/>Conference",
     subtitle: "On Human Capital<br/>Intelligence",
     description: "19–20 February 2027 | Vishwa Yuvak Kendra, New Delhi",
-    image: "/slideA.jpg",
-    scale: 0.8,
+    image: "/slide_1.jpg",
+    scale: 2,
   },
   {
     title: "FORGING<br/>HUMAN<br/>POTENTIAL",
