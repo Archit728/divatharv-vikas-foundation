@@ -217,7 +217,7 @@ export default function Footer() {
               {/* First Logo Block */}
               <div className="flex flex-col items-center text-center">
                 <Image
-                  src="/footer iftdo.jpg"
+                  src="/updated_logo.jpg"
                   alt="IFTDO logo"
                   width={150}
                   height={100}
